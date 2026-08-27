@@ -1,0 +1,43 @@
+div.logo{
+  color: blue;
+  font-weight: 700;
+  font-size:larger;
+}
+nav ul {
+  list-style-type: none; /*removes dots before lists*/
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Prevents lists items from going outside of the list*/
+  background-color: rgb(94, 255, 0);
+
+  /*fixes the bar on top*/
+  position: fixed;
+  top: 10;
+  width: 100%;
+}
+
+nav ul li{
+  float: left;  /*Makes li float next to eachother*/
+  border-right: 1px  solid black;
+}
+
+nav ul li a{
+  display: block; /*allow us to specify padding, height, width, and margins to <a>*/
+  color: rgb(185, 11, 156);
+  text-align: center;
+  padding: 14px 16px; /*add some padding between <a> elements*/
+  text-decoration: none;  /*removes underline from links*/
+}
+
+nav ul li:last-child{
+  border-right: none;
+}
+
+nav ul li a:hover{
+  background-color: orange;
+}
+
+nav ul li a.active{
+  background-color:blueviolet;
+}
+
